@@ -1,0 +1,1 @@
+Panini press is a simple tool to build Sanskrit padas using the rules from Ashtadhyayi.
